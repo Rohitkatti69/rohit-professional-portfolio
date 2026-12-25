@@ -76,49 +76,6 @@
       }
     }
 
-    /* PRINT */
-
-    @media print {
-      body {
-        background: white !important;
-        color: black !important;
-      }
-
-      header,
-      footer,
-      .hero,
-      #about,
-      #education,
-      #skills,
-      #projects,
-      #biodata,
-      #contact,
-      .resume-actions {
-        display: none !important;
-      }
-
-      .resume-section {
-        display: block !important;
-        padding: 0 !important;
-        margin: 0 !important;
-      }
-
-      .resume-card {
-        background: white !important;
-        color: black !important;
-        border: none !important;
-        box-shadow: none !important;
-      }
-
-      .resume-card h2,
-      .resume-card h3,
-      .resume-card p,
-      .resume-card li,
-      .resume-card a {
-        color: black !important;
-      }
-    }
-
     /* HOME PAGE PROFILE PHOTO */
 
     .hero-photo-wrap {
@@ -169,7 +126,14 @@
     <a href="#skills">Skills</a>
     <a href="#projects">Projects</a>
     <a href="#contact">Contact</a>
-    <a href="#resume" class="nav-resume">Resume ↗</a>
+
+    <!-- RESUME OPENS IN NEW TAB -->
+    <a href="./resume.html"
+       class="nav-resume"
+       target="_blank"
+       rel="noopener noreferrer">
+      Resume ↗
+    </a>
   </nav>
 
 </header>
@@ -258,6 +222,7 @@
 
   <div class="documents-grid">
 
+    <!-- BIODATA -->
     <div class="document-card">
 
       <div class="document-icon">✦</div>
@@ -270,7 +235,10 @@
 
       <div class="document-buttons">
 
-        <a href="./biodata.html" class="btn btn-gold">
+        <a href="./biodata.html"
+           class="btn btn-gold"
+           target="_blank"
+           rel="noopener noreferrer">
           View Biodata ↗
         </a>
 
@@ -284,6 +252,7 @@
 
     </div>
 
+    <!-- RESUME -->
     <div class="document-card">
 
       <div class="document-icon">▤</div>
@@ -297,15 +266,20 @@
 
       <div class="document-buttons">
 
-        <a href="#resume" class="btn btn-gold">
+        <!-- OPENS RESUME IN NEW TAB -->
+        <a href="./resume.html"
+           class="btn btn-gold"
+           target="_blank"
+           rel="noopener noreferrer">
           View Resume ↗
         </a>
 
-        <button type="button"
-                class="btn btn-outline"
-                onclick="window.print()">
-          Print / Save PDF ↓
-        </button>
+        <a href="./resume.html"
+           class="btn btn-outline"
+           target="_blank"
+           rel="noopener noreferrer">
+          Open Resume to Print ↗
+        </a>
 
       </div>
 
@@ -403,121 +377,10 @@
 
 </section>
 
-<!-- RESUME -->
-<section class="section resume-section" id="resume">
-
-  <p class="eyebrow">06 / PROFESSIONAL PROFILE</p>
-
-  <h2>My <span>Resume</span></h2>
-
-  <div class="resume-card">
-
-    <div class="resume-header">
-
-      <h2>Rohit D Katti</h2>
-
-      <p>Computer Science & Engineering Student</p>
-
-      <p>Belagavi, Karnataka</p>
-
-      <div class="resume-contact">
-
-        <a href="tel:+917795310403">
-          +91 77953 10403
-        </a>
-
-        <a href="mailto:rohitkatti964@gmail.com">
-          rohitkatti964@gmail.com
-        </a>
-
-        <a href="https://github.com/Rohitkatti69"
-           target="_blank" rel="noopener noreferrer">
-          GitHub ↗
-        </a>
-
-      </div>
-
-    </div>
-
-    <div class="resume-content">
-
-      <h3>Professional Summary</h3>
-
-      <p>
-        Motivated Computer Science and Engineering student interested
-        in programming, web development and emerging technologies.
-        Enjoys developing practical projects and improving technical
-        and problem-solving skills.
-      </p>
-
-      <h3>Education</h3>
-
-      <p><strong>B.E. – Computer Science and Engineering</strong></p>
-
-      <p>Maratha Mandal Engineering College, Belagavi</p>
-
-      <p>Currently pursuing 5th Semester</p>
-
-      <h3>Technical Skills</h3>
-
-      <ul>
-        <li>C Programming</li>
-        <li>Java</li>
-        <li>Python</li>
-        <li>HTML and CSS</li>
-        <li>JavaScript</li>
-      </ul>
-
-      <h3>Soft Skills</h3>
-
-      <ul>
-        <li>Problem Solving</li>
-        <li>Teamwork</li>
-        <li>Communication</li>
-        <li>Willingness to Learn</li>
-      </ul>
-
-      <h3>Projects</h3>
-
-      <p><strong>1. Rain Detector</strong></p>
-
-      <p>
-        Developed a mini project using a rain sensor to detect rainfall
-        and provide an alert when rain is detected.
-      </p>
-
-      <p><strong>2. Personal Portfolio Website</strong></p>
-
-      <p>
-        Created a personal website to showcase academic details,
-        technical skills and projects using HTML, CSS and JavaScript.
-      </p>
-
-      <h3>Professional Interests</h3>
-
-      <p>
-        Web Development, Software Development and Emerging Technologies.
-      </p>
-
-    </div>
-
-    <div class="resume-actions">
-
-      <button type="button" class="btn btn-gold"
-              onclick="window.print()">
-        Print / Save as PDF ↓
-      </button>
-
-    </div>
-
-  </div>
-
-</section>
-
 <!-- CONTACT -->
 <section class="section contact-section" id="contact">
 
-  <p class="eyebrow">07 / GET IN TOUCH</p>
+  <p class="eyebrow">06 / GET IN TOUCH</p>
 
   <h2>Let's create something <span>great.</span></h2>
 
