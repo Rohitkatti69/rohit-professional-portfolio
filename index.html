@@ -9,7 +9,7 @@
 
   <title>Rohit D Katti | Portfolio</title>
 
-  <link rel="stylesheet" href="./style.css?v=5">
+  <link rel="stylesheet" href="./style.css?v=6">
 
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
 
@@ -76,6 +76,8 @@
       }
     }
 
+    /* PRINT */
+
     @media print {
       body {
         background: white !important;
@@ -114,6 +116,36 @@
       .resume-card li,
       .resume-card a {
         color: black !important;
+      }
+    }
+
+    /* HOME PAGE PROFILE PHOTO */
+
+    .hero-photo-wrap {
+      width: 300px;
+      height: 380px;
+      flex: 0 0 300px;
+      border: 2px solid #d6b875;
+      border-radius: 150px 150px 20px 20px;
+      overflow: hidden;
+      box-shadow: 0 0 40px rgba(214,184,117,0.15);
+      background: #141414;
+    }
+
+    .hero-photo-wrap img {
+      display: block;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center 30%;
+    }
+
+    @media (max-width: 900px) {
+      .hero-photo-wrap {
+        width: 230px;
+        height: 290px;
+        flex: 0 0 290px;
+        align-self: center;
       }
     }
   </style>
@@ -185,7 +217,10 @@
 
   </div>
 
-  <div class="hero-mark">RD<span>.</span></div>
+  <!-- PROFILE PHOTO -->
+  <div class="hero-photo-wrap">
+    <img src="./profile.webp" alt="Rohit D Katti">
+  </div>
 
 </section>
 
@@ -210,7 +245,7 @@
 
 </section>
 
-<!-- DOCUMENTS: BIODATA & RESUME -->
+<!-- DOCUMENTS -->
 <section class="section" id="biodata">
 
   <p class="eyebrow">02 / PERSONAL & PROFESSIONAL DETAILS</p>
@@ -223,7 +258,6 @@
 
   <div class="documents-grid">
 
-    <!-- BIODATA CARD -->
     <div class="document-card">
 
       <div class="document-icon">✦</div>
@@ -231,8 +265,7 @@
       <h3>Personal Biodata</h3>
 
       <p>
-        View my personal information, academic details,
-        skills and background.
+        View my personal information and background.
       </p>
 
       <div class="document-buttons">
@@ -251,7 +284,6 @@
 
     </div>
 
-    <!-- RESUME CARD -->
     <div class="document-card">
 
       <div class="document-icon">▤</div>
