@@ -4,11 +4,14 @@ const navLinks = document.getElementById("navLinks");
 
 menuToggle.addEventListener("click", () => {
   navLinks.classList.toggle("active");
+  menuToggle.textContent =
+    navLinks.classList.contains("active") ? "✕" : "☰";
 });
 
-document.querySelectorAll(".nav-links a").forEach(link => {
+document.querySelectorAll("#navLinks a").forEach(link => {
   link.addEventListener("click", () => {
     navLinks.classList.remove("active");
+    menuToggle.textContent = "☰";
   });
 });
 
