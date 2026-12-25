@@ -5,173 +5,114 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="theme-color" content="#090909">
-  <meta name="description" content="Rohit D Katti - Personal Biodata">
-
   <title>Rohit D Katti | Biodata</title>
 
-  <link rel="stylesheet" href="./style.css?v=6">
-
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
 
   <style>
-    .biodata-page {
-      min-height: 100vh;
-      padding: 60px 20px;
-    }
-
     .biodata-container {
-      max-width: 900px;
-      margin: auto;
-      background: #111;
+      max-width: 850px;
+      margin: 60px auto;
+      padding: 40px;
+      background: #141414;
       border: 1px solid rgba(214,184,117,0.25);
       border-radius: 18px;
-      padding: 45px;
-      box-shadow: 0 20px 60px rgba(0,0,0,0.35);
     }
 
     .biodata-header {
       text-align: center;
-      padding-bottom: 30px;
+      padding-bottom: 25px;
       border-bottom: 1px solid rgba(214,184,117,0.3);
+      margin-bottom: 30px;
     }
 
     .biodata-header h1 {
-      font-family: 'Playfair Display', serif;
       color: #d6b875;
-      font-size: 36px;
-      margin-bottom: 10px;
+      font-size: 32px;
+      margin-bottom: 8px;
     }
 
     .biodata-header p {
       color: #aaa;
-      line-height: 1.8;
     }
 
-    .biodata-section {
-      margin-top: 35px;
-    }
-
-    .biodata-section h2 {
-      color: #d6b875;
-      font-size: 20px;
-      margin-bottom: 18px;
-      padding-bottom: 10px;
-      border-bottom: 1px solid rgba(214,184,117,0.2);
-    }
-
-    .biodata-table {
+    .details-table {
       width: 100%;
       border-collapse: collapse;
     }
 
-    .biodata-table td {
-      padding: 13px 10px;
-      border-bottom: 1px solid #292929;
-      color: #eee;
-      vertical-align: top;
-      line-height: 1.6;
+    .details-table td {
+      padding: 16px 12px;
+      border-bottom: 1px solid rgba(214,184,117,0.15);
+      color: #f5f2eb;
     }
 
-    .biodata-table td:first-child {
-      color: #aaa;
-      width: 38%;
+    .details-table td:first-child {
+      color: #d6b875;
       font-weight: 600;
+      width: 35%;
     }
 
-    .biodata-section ul {
-      padding-left: 22px;
-      color: #ddd;
-      line-height: 2;
-    }
-
-    .biodata-section p {
-      color: #ddd;
-      line-height: 1.8;
+    .details-table a {
+      color: #d6b875;
+      text-decoration: none;
     }
 
     .biodata-actions {
       display: flex;
       justify-content: center;
-      flex-wrap: wrap;
       gap: 15px;
-      margin-top: 40px;
-    }
-
-    .biodata-footer {
-      text-align: center;
+      flex-wrap: wrap;
       margin-top: 30px;
-      color: #777;
-      font-size: 13px;
     }
 
-    @media (max-width: 600px) {
-      .biodata-page {
-        padding: 25px 12px;
-      }
+    .biodata-actions a,
+    .biodata-actions button {
+      padding: 12px 22px;
+      background: #d6b875;
+      color: #090909;
+      border: none;
+      border-radius: 8px;
+      text-decoration: none;
+      font-weight: 600;
+      cursor: pointer;
+    }
 
+    @media(max-width: 600px) {
       .biodata-container {
-        padding: 25px 18px;
+        margin: 25px 15px;
+        padding: 22px 15px;
       }
 
-      .biodata-header h1 {
-        font-size: 28px;
-      }
-
-      .biodata-table td {
-        padding: 10px 5px;
-        font-size: 13px;
-      }
-
-      .biodata-table td:first-child {
-        width: 40%;
+      .details-table td {
+        padding: 13px 8px;
+        font-size: 14px;
+        overflow-wrap: anywhere;
       }
     }
 
     @media print {
-      @page {
-        margin: 15mm;
-      }
-
       body {
         background: white !important;
         color: black !important;
       }
 
-      .biodata-page {
-        padding: 0;
-      }
-
       .biodata-container {
+        margin: 0 auto;
         background: white !important;
+        border: 1px solid #ccc;
         color: black !important;
-        border: none;
-        box-shadow: none;
-        padding: 15px;
       }
 
       .biodata-header h1,
-      .biodata-section h2 {
-        color: #8a6826 !important;
-      }
-
-      .biodata-header p,
-      .biodata-section p,
-      .biodata-section ul,
-      .biodata-table td {
+      .details-table td,
+      .details-table td:first-child,
+      .details-table a {
         color: black !important;
       }
 
-      .biodata-table td {
-        border-bottom: 1px solid #ddd;
-      }
-
-      .biodata-actions,
-      .biodata-footer {
-        display: none !important;
-      }
-
-      .biodata-section {
-        break-inside: avoid;
+      .biodata-actions {
+        display: none;
       }
     }
   </style>
@@ -179,194 +120,71 @@
 
 <body>
 
-<main class="biodata-page">
+  <main class="biodata-container">
 
-  <div class="biodata-container">
-
-    <!-- HEADER -->
     <header class="biodata-header">
-
-      <p class="eyebrow">PERSONAL PROFILE</p>
-
-      <h1>ROHIT D KATTI</h1>
-
-      <p>Computer Science & Engineering Student</p>
-
-      <p>Belagavi, Karnataka, India</p>
-
+      <h1>PERSONAL BIODATA</h1>
+      <p>Personal Information</p>
     </header>
 
-    <!-- PERSONAL DETAILS -->
-    <section class="biodata-section">
+    <table class="details-table">
+      <tr>
+        <td>Full Name</td>
+        <td>Rohit D Katti</td>
+      </tr>
 
-      <h2>01 / Personal Information</h2>
+      <tr>
+        <td>Date of Birth</td>
+        <td>09/07/2006</td>
+      </tr>
 
-      <table class="biodata-table">
-        <tr>
-          <td>Full Name</td>
-          <td>Rohit D Katti</td>
-        </tr>
+      <tr>
+        <td>Gender</td>
+        <td>Male</td>
+      </tr>
 
-        <tr>
-          <td>Phone Number</td>
-          <td>+91 77953 10403</td>
-        </tr>
+      <tr>
+        <td>Nationality</td>
+        <td>Indian</td>
+      </tr>
 
-        <tr>
-          <td>Email Address</td>
-          <td>rohitkatti964@gmail.com</td>
-        </tr>
+      <tr>
+        <td>Phone Number</td>
+        <td>+91 77953 10403</td>
+      </tr>
 
-        <tr>
-          <td>Location</td>
-          <td>Belagavi, Karnataka, India</td>
-        </tr>
+      <tr>
+        <td>Email Address</td>
+        <td>
+          <a href="mailto:rohitkatti964@gmail.com">
+            rohitkatti964@gmail.com
+          </a>
+        </td>
+      </tr>
 
-        <tr>
-          <td>GitHub</td>
-          <td>
-            <a href="https://github.com/Rohitkatti69"
-               target="_blank" rel="noopener noreferrer">
-              github.com/Rohitkatti69 ↗
-            </a>
-          </td>
-        </tr>
-      </table>
+      <tr>
+        <td>Address</td>
+        <td>Belagavi, Karnataka, India</td>
+      </tr>
 
-    </section>
+      <tr>
+        <td>GitHub</td>
+        <td>
+          <a href="https://github.com/Rohitkatti69"
+             target="_blank"
+             rel="noopener noreferrer">
+            github.com/Rohitkatti69
+          </a>
+        </td>
+      </tr>
+    </table>
 
-    <!-- EDUCATION -->
-    <section class="biodata-section">
-
-      <h2>02 / Educational Details</h2>
-
-      <table class="biodata-table">
-        <tr>
-          <td>Degree</td>
-          <td>Bachelor of Engineering (B.E.)</td>
-        </tr>
-
-        <tr>
-          <td>Branch</td>
-          <td>Computer Science and Engineering</td>
-        </tr>
-
-        <tr>
-          <td>College</td>
-          <td>Maratha Mandal Engineering College, Belagavi</td>
-        </tr>
-
-        <tr>
-          <td>Current Semester</td>
-          <td>5th Semester</td>
-        </tr>
-      </table>
-
-    </section>
-
-    <!-- TECHNICAL SKILLS -->
-    <section class="biodata-section">
-
-      <h2>03 / Technical Skills</h2>
-
-      <ul>
-        <li>C Programming</li>
-        <li>Java</li>
-        <li>Python</li>
-        <li>HTML</li>
-        <li>CSS</li>
-        <li>JavaScript</li>
-      </ul>
-
-    </section>
-
-    <!-- STRENGTHS -->
-    <section class="biodata-section">
-
-      <h2>04 / Personal Strengths</h2>
-
-      <ul>
-        <li>Problem-solving abilities</li>
-        <li>Teamwork and collaboration</li>
-        <li>Communication skills</li>
-        <li>Willingness to learn new technologies</li>
-        <li>Adaptability</li>
-      </ul>
-
-    </section>
-
-    <!-- PROJECTS -->
-    <section class="biodata-section">
-
-      <h2>05 / Academic Projects</h2>
-
-      <p><strong>1. Rain Detector</strong></p>
-
-      <p>
-        A mini project that uses a rain sensor to detect rainfall
-        and provides an alert when rain is detected.
-      </p>
-
-      <p><strong>2. Personal Portfolio Website</strong></p>
-
-      <p>
-        A personal website developed using HTML, CSS and JavaScript
-        to showcase my profile, education, skills and projects.
-      </p>
-
-    </section>
-
-    <!-- CAREER INTERESTS -->
-    <section class="biodata-section">
-
-      <h2>06 / Professional Interests</h2>
-
-      <ul>
-        <li>Web Development</li>
-        <li>Software Development</li>
-        <li>Emerging Technologies</li>
-        <li>Programming and Problem Solving</li>
-      </ul>
-
-    </section>
-
-    <!-- DECLARATION -->
-    <section class="biodata-section">
-
-      <h2>07 / Declaration</h2>
-
-      <p>
-        I hereby declare that the information provided above is true
-        and correct to the best of my knowledge and belief.
-      </p>
-
-    </section>
-
-    <!-- ACTION BUTTONS -->
     <div class="biodata-actions">
-
-      <a href="./index.html#biodata"
-         target="_blank"
-         rel="noopener noreferrer"
-         class="btn btn-outline">
-        ← Back to Portfolio
-      </a>
-
-      <button type="button"
-              class="btn btn-gold"
-              onclick="window.print()">
-        Print / Save as PDF ↓
-      </button>
-
+      <a href="index.html">Back to Portfolio</a>
+      <button onclick="window.print()">Download / Print PDF</button>
     </div>
 
-    <footer class="biodata-footer">
-      © 2026 Rohit D Katti. All Rights Reserved.
-    </footer>
-
-  </div>
-
-</main>
+  </main>
 
 </body>
 </html>
