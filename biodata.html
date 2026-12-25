@@ -8,107 +8,275 @@
 
   <title>Rohit D Katti | Biodata</title>
 
-  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="./style.css">
 
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+
+  <style>
+    .biodata-section {
+      padding: 120px 8% 70px;
+      max-width: 1100px;
+      margin: auto;
+    }
+
+    .biodata-title {
+      font-family: 'Playfair Display', serif;
+      font-size: clamp(38px, 6vw, 58px);
+      margin-bottom: 35px;
+    }
+
+    .biodata-title span {
+      color: #d6b875;
+    }
+
+    .biodata-card {
+      background: #141414;
+      border: 1px solid rgba(214,184,117,0.25);
+      border-radius: 18px;
+      padding: 45px;
+      box-shadow: 0 15px 45px rgba(0,0,0,0.3);
+    }
+
+    .biodata-header {
+      text-align: center;
+      padding-bottom: 28px;
+      margin-bottom: 30px;
+      border-bottom: 1px solid rgba(214,184,117,0.3);
+    }
+
+    .biodata-header h2 {
+      font-family: 'Playfair Display', serif;
+      font-size: 32px;
+      color: #d6b875;
+      margin-bottom: 8px;
+    }
+
+    .biodata-header p {
+      color: #a6a6a6;
+      margin: 5px 0;
+    }
+
+    .biodata-content h3 {
+      color: #d6b875;
+      font-size: 19px;
+      margin: 28px 0 15px;
+      padding-bottom: 9px;
+      border-bottom: 1px solid rgba(214,184,117,0.18);
+    }
+
+    .biodata-content p,
+    .biodata-content li {
+      color: #d0d0d0;
+      line-height: 1.8;
+      font-size: 15px;
+    }
+
+    .biodata-content strong {
+      color: #f5f2eb;
+    }
+
+    .biodata-content ul {
+      padding-left: 22px;
+    }
+
+    .biodata-actions {
+      display: flex;
+      justify-content: center;
+      gap: 15px;
+      flex-wrap: wrap;
+      margin-top: 38px;
+    }
+
+    .biodata-footer {
+      text-align: center;
+      padding: 25px 15px;
+      color: #a6a6a6;
+      border-top: 1px solid rgba(214,184,117,0.15);
+    }
+
+    @media (max-width: 600px) {
+      .biodata-section {
+        padding: 100px 5% 45px;
+      }
+
+      .biodata-card {
+        padding: 25px 20px;
+      }
+
+      .biodata-header h2 {
+        font-size: 26px;
+      }
+    }
+
+    @media print {
+      body {
+        background: white !important;
+        color: black !important;
+      }
+
+      .navbar,
+      .biodata-actions,
+      footer {
+        display: none !important;
+      }
+
+      .biodata-section {
+        padding: 0;
+        max-width: 100%;
+      }
+
+      .biodata-card {
+        background: white !important;
+        color: black !important;
+        border: none;
+        box-shadow: none;
+        padding: 10px;
+      }
+
+      .biodata-header h2,
+      .biodata-content h3 {
+        color: #8b6b2d !important;
+      }
+
+      .biodata-header p,
+      .biodata-content p,
+      .biodata-content li,
+      .biodata-content strong {
+        color: black !important;
+      }
+
+      .biodata-content h3 {
+        border-bottom: 1px solid #ccc;
+      }
+
+      a {
+        text-decoration: none;
+      }
+
+      @page {
+        size: A4;
+        margin: 18mm;
+      }
+    }
+  </style>
 </head>
 
 <body>
 
-<header class="navbar">
-  <a href="index.html" class="logo">ROHIT<span>.</span></a>
+  <header class="navbar">
+    <a href="./index.html" class="logo">ROHIT<span>.</span></a>
 
-  <nav>
-    <a href="index.html">Home</a>
-    <a href="index.html#about">About</a>
-    <a href="index.html#education">Education</a>
-    <a href="index.html#contact">Contact</a>
-  </nav>
-</header>
+    <nav>
+      <a href="./index.html">Home</a>
+      <a href="./index.html#about">About</a>
+      <a href="./index.html#education">Education</a>
+      <a href="./index.html#contact">Contact</a>
+    </nav>
+  </header>
 
-<main>
+  <main>
 
-<section class="section">
+    <section class="biodata-section">
 
-  <p class="eyebrow">PERSONAL PROFILE</p>
+      <p class="eyebrow">PERSONAL PROFILE</p>
 
-  <h1>My <span>Biodata</span></h1>
+      <h1 class="biodata-title">
+        My <span>Biodata</span>
+      </h1>
 
-  <div class="resume-card">
+      <div class="biodata-card">
 
-    <div class="resume-header">
-      <h2>Rohit D Katti</h2>
-      <p>Computer Science & Engineering Student</p>
-      <p>Belagavi, Karnataka, India</p>
-    </div>
+        <div class="biodata-header">
+          <h2>Rohit D Katti</h2>
+          <p>Computer Science & Engineering Student</p>
+          <p>Belagavi, Karnataka, India</p>
+        </div>
 
-    <div class="resume-content">
+        <div class="biodata-content">
 
-      <h3>Personal Information</h3>
+          <h3>01. Personal Information</h3>
 
-      <p><strong>Name:</strong> Rohit D Katti</p>
-      <p><strong>Location:</strong> Belagavi, Karnataka</p>
-      <p><strong>Phone:</strong> +91 77953 10403</p>
-      <p><strong>Email:</strong> rohitkatti964@gmail.com</p>
+          <p><strong>Name:</strong> Rohit D Katti</p>
+          <p><strong>Location:</strong> Belagavi, Karnataka</p>
+          <p><strong>Phone:</strong> +91 77953 10403</p>
+          <p><strong>Email:</strong> rohitkatti964@gmail.com</p>
 
-      <h3>Educational Details</h3>
+          <h3>02. Educational Details</h3>
 
-      <p><strong>Degree:</strong> Bachelor of Engineering</p>
-      <p><strong>Branch:</strong> Computer Science and Engineering</p>
-      <p><strong>College:</strong> Maratha Mandal Engineering College, Belagavi</p>
-      <p><strong>Current Semester:</strong> 5th Semester</p>
+          <p><strong>Degree:</strong> Bachelor of Engineering (B.E.)</p>
+          <p><strong>Branch:</strong> Computer Science and Engineering</p>
+          <p><strong>College:</strong> Maratha Mandal Engineering College, Belagavi</p>
+          <p><strong>Current Semester:</strong> 5th Semester</p>
 
-      <h3>Technical Skills</h3>
+          <h3>03. Technical Skills</h3>
 
-      <ul>
-        <li>C Programming</li>
-        <li>Java</li>
-        <li>Python</li>
-        <li>HTML and CSS</li>
-        <li>JavaScript</li>
-      </ul>
+          <ul>
+            <li>C Programming</li>
+            <li>Java</li>
+            <li>Python</li>
+            <li>HTML and CSS</li>
+            <li>JavaScript</li>
+          </ul>
 
-      <h3>Strengths</h3>
+          <h3>04. Strengths</h3>
 
-      <ul>
-        <li>Problem Solving</li>
-        <li>Teamwork</li>
-        <li>Communication</li>
-        <li>Willingness to Learn</li>
-      </ul>
+          <ul>
+            <li>Problem Solving</li>
+            <li>Teamwork</li>
+            <li>Communication</li>
+            <li>Willingness to Learn</li>
+          </ul>
 
-      <h3>Projects</h3>
+          <h3>05. Projects</h3>
 
-      <p><strong>Rain Detector:</strong> A mini project that detects rainfall using a rain sensor and provides an alert.</p>
+          <p>
+            <strong>Rain Detector:</strong>
+            A mini project that detects rainfall using a rain sensor
+            and provides an alert.
+          </p>
 
-      <p><strong>Personal Portfolio:</strong> A website created using HTML, CSS and JavaScript to showcase my profile and projects.</p>
+          <p>
+            <strong>Personal Portfolio:</strong>
+            A website developed using HTML, CSS and JavaScript
+            to showcase my profile, skills and projects.
+          </p>
 
-    </div>
+          <h3>06. Professional Interests</h3>
 
-    <div class="resume-actions">
-      <a href="index.html#biodata" class="btn btn-outline">
-        ← Back to Portfolio
-      </a>
+          <ul>
+            <li>Web Development</li>
+            <li>Software Development</li>
+            <li>Emerging Technologies</li>
+          </ul>
 
-      <button class="btn btn-gold" onclick="window.print()">
-        Print / Save as PDF ↓
-      </button>
-    </div>
+        </div>
 
-  </div>
+        <div class="biodata-actions">
 
-</section>
+          <a href="./index.html#biodata" class="btn btn-outline">
+            ← Back to Portfolio
+          </a>
 
-</main>
+          <button class="btn btn-gold" onclick="window.print()">
+            Print / Save as PDF ↓
+          </button>
 
-<footer>
-  <p>© <span id="year"></span> Rohit D Katti. Crafted with purpose.</p>
-</footer>
+        </div>
 
-<script>
-  document.getElementById("year").textContent =
-    new Date().getFullYear();
-</script>
+      </div>
+
+    </section>
+
+  </main>
+
+  <footer class="biodata-footer">
+    <p>© <span id="year"></span> Rohit D Katti. Crafted with purpose.</p>
+  </footer>
+
+  <script>
+    document.getElementById("year").textContent =
+      new Date().getFullYear();
+  </script>
 
 </body>
 </html>
