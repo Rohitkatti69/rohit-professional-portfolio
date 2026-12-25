@@ -5,6 +5,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="theme-color" content="#090909">
+
   <title>Rohit D Katti | Biodata</title>
 
   <link rel="stylesheet" href="style.css">
@@ -58,6 +59,42 @@
       text-decoration: none;
     }
 
+    .languages {
+      margin-top: 30px;
+    }
+
+    .languages h2,
+    .declaration h2 {
+      color: #d6b875;
+      font-size: 18px;
+      margin-bottom: 12px;
+    }
+
+    .languages ul {
+      list-style: none;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    .languages li {
+      background: #1b1b1b;
+      color: #d6b875;
+      border: 1px solid rgba(214,184,117,0.2);
+      padding: 9px 18px;
+      border-radius: 7px;
+    }
+
+    .declaration {
+      margin-top: 30px;
+    }
+
+    .declaration p {
+      color: #c7c4bc;
+      font-size: 14px;
+      line-height: 1.8;
+    }
+
     .biodata-actions {
       display: flex;
       justify-content: center;
@@ -101,14 +138,22 @@
         margin: 0 auto;
         background: white !important;
         border: 1px solid #ccc;
-        color: black !important;
       }
 
       .biodata-header h1,
       .details-table td,
       .details-table td:first-child,
-      .details-table a {
+      .details-table a,
+      .languages h2,
+      .languages li,
+      .declaration h2,
+      .declaration p {
         color: black !important;
+      }
+
+      .languages li {
+        background: white !important;
+        border: 1px solid #ccc;
       }
 
       .biodata-actions {
@@ -127,6 +172,7 @@
       <p>Personal Information</p>
     </header>
 
+    <!-- PERSONAL DETAILS -->
     <table class="details-table">
       <tr>
         <td>Full Name</td>
@@ -166,19 +212,28 @@
         <td>Address</td>
         <td>Belagavi, Karnataka, India</td>
       </tr>
-
-      <tr>
-        <td>GitHub</td>
-        <td>
-          <a href="https://github.com/Rohitkatti69"
-             target="_blank"
-             rel="noopener noreferrer">
-            github.com/Rohitkatti69
-          </a>
-        </td>
-      </tr>
     </table>
 
+    <!-- LANGUAGES -->
+    <section class="languages">
+      <h2>Languages Known</h2>
+      <ul>
+        <li>Kannada</li>
+        <li>English</li>
+        <li>Hindi</li>
+      </ul>
+    </section>
+
+    <!-- DECLARATION -->
+    <section class="declaration">
+      <h2>Declaration</h2>
+      <p>
+        I hereby declare that the information provided above is
+        true and correct to the best of my knowledge and belief.
+      </p>
+    </section>
+
+    <!-- BUTTONS -->
     <div class="biodata-actions">
       <a href="index.html">Back to Portfolio</a>
       <button onclick="window.print()">Download / Print PDF</button>
