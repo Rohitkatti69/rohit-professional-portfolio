@@ -27,6 +27,19 @@
       margin-bottom: 30px;
     }
 
+    .biodata-photo {
+      width: 140px;
+      height: 140px;
+      display: block;
+      object-fit: cover;
+      object-position: center 25%;
+      border-radius: 50%;
+      border: 3px solid #d6b875;
+      padding: 4px;
+      margin: 0 auto 18px;
+      box-shadow: 0 0 28px rgba(214,184,117,0.16);
+    }
+
     .biodata-header h1 {
       color: #d6b875;
       font-size: 32px;
@@ -121,6 +134,11 @@
         padding: 22px 15px;
       }
 
+      .biodata-photo {
+        width: 120px;
+        height: 120px;
+      }
+
       .details-table td {
         padding: 13px 8px;
         font-size: 14px;
@@ -168,6 +186,14 @@
   <main class="biodata-container">
 
     <header class="biodata-header">
+
+      <!-- PROFILE PHOTO -->
+      <img
+        src="./profile1.webp"
+        alt="Rohit D Katti"
+        class="biodata-photo"
+      >
+
       <h1>PERSONAL BIODATA</h1>
       <p>Personal Information</p>
     </header>
