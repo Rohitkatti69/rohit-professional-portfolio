@@ -145,14 +145,6 @@
         color: black !important;
       }
 
-      .biodata-content h3 {
-        border-bottom: 1px solid #ccc;
-      }
-
-      a {
-        text-decoration: none;
-      }
-
       @page {
         size: A4;
         margin: 18mm;
@@ -257,9 +249,16 @@
             ← Back to Portfolio
           </a>
 
-          <button class="btn btn-gold" onclick="window.print()">
-            Print / Save as PDF ↓
+          <button class="btn btn-outline" onclick="window.print()">
+            Print Biodata
           </button>
+
+          <a
+            href="./biodata.pdf"
+            class="btn btn-gold"
+            download="Rohit_D_Katti_Biodata.pdf">
+            Download Biodata ↓
+          </a>
 
         </div>
 
