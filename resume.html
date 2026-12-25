@@ -1,31 +1,216 @@
 
-<!-- RESUME -->
-<section class="section resume-section" id="resume">
-  <p class="eyebrow">06 / PROFESSIONAL PROFILE</p>
-  <h2>My <span>Resume</span></h2>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#090909">
+  <meta name="description" content="Rohit D Katti - Professional Resume">
 
-  <div class="resume-card">
+  <title>Rohit D Katti | Resume</title>
 
-    <div class="resume-header">
-      <h2>Rohit D Katti</h2>
+  <link rel="stylesheet" href="./style.css?v=6">
+
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+
+  <style>
+    .resume-page {
+      min-height: 100vh;
+      padding: 60px 20px;
+    }
+
+    .resume-container {
+      max-width: 900px;
+      margin: auto;
+      padding: 45px;
+      background: #111;
+      border: 1px solid rgba(214,184,117,0.25);
+      border-radius: 18px;
+      box-shadow: 0 20px 60px rgba(0,0,0,0.35);
+    }
+
+    .resume-header {
+      text-align: center;
+      padding-bottom: 30px;
+      border-bottom: 1px solid rgba(214,184,117,0.3);
+    }
+
+    .resume-header h1 {
+      font-family: 'Playfair Display', serif;
+      color: #d6b875;
+      font-size: 38px;
+      margin-bottom: 10px;
+    }
+
+    .resume-header p {
+      color: #aaa;
+      line-height: 1.8;
+    }
+
+    .resume-contact {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 12px 22px;
+      margin-top: 18px;
+    }
+
+    .resume-contact a {
+      color: #d6b875;
+      text-decoration: none;
+      font-size: 14px;
+    }
+
+    .resume-section {
+      margin-top: 32px;
+    }
+
+    .resume-section h2 {
+      color: #d6b875;
+      font-size: 20px;
+      margin-bottom: 15px;
+      padding-bottom: 10px;
+      border-bottom: 1px solid rgba(214,184,117,0.2);
+    }
+
+    .resume-section p {
+      color: #ddd;
+      line-height: 1.8;
+      margin-bottom: 10px;
+    }
+
+    .resume-section ul {
+      padding-left: 22px;
+      color: #ddd;
+      line-height: 2;
+    }
+
+    .resume-section strong {
+      color: #f5f2eb;
+    }
+
+    .resume-actions {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 15px;
+      margin-top: 40px;
+    }
+
+    .resume-footer {
+      text-align: center;
+      color: #777;
+      font-size: 13px;
+      margin-top: 30px;
+    }
+
+    @media(max-width:600px) {
+      .resume-page {
+        padding: 25px 12px;
+      }
+
+      .resume-container {
+        padding: 25px 18px;
+      }
+
+      .resume-header h1 {
+        font-size: 29px;
+      }
+
+      .resume-section p,
+      .resume-section li {
+        font-size: 14px;
+      }
+    }
+
+    @media print {
+      @page {
+        margin: 15mm;
+      }
+
+      body {
+        background: white !important;
+        color: black !important;
+      }
+
+      .resume-page {
+        padding: 0;
+      }
+
+      .resume-container {
+        background: white !important;
+        color: black !important;
+        border: none;
+        box-shadow: none;
+        padding: 10px;
+      }
+
+      .resume-header h1,
+      .resume-section h2 {
+        color: #8a6826 !important;
+      }
+
+      .resume-header p,
+      .resume-section p,
+      .resume-section li,
+      .resume-contact a,
+      .resume-section strong {
+        color: black !important;
+      }
+
+      .resume-actions,
+      .resume-footer {
+        display: none !important;
+      }
+
+      .resume-section {
+        break-inside: avoid;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+<main class="resume-page">
+
+  <div class="resume-container">
+
+    <!-- HEADER -->
+    <header class="resume-header">
+
+      <p class="eyebrow">PROFESSIONAL RESUME</p>
+
+      <h1>ROHIT D KATTI</h1>
+
       <p>Computer Science & Engineering Student</p>
-      <p>Belagavi, Karnataka</p>
+
+      <p>Belagavi, Karnataka, India</p>
 
       <div class="resume-contact">
-        <a href="tel:+917795310403">+91 77953 10403</a>
+
+        <a href="tel:+917795310403">
+          +91 77953 10403
+        </a>
+
         <a href="mailto:rohitkatti964@gmail.com">
           rohitkatti964@gmail.com
         </a>
+
         <a href="https://github.com/Rohitkatti69"
            target="_blank" rel="noopener noreferrer">
           GitHub ↗
         </a>
+
       </div>
-    </div>
 
-    <div class="resume-content">
+    </header>
 
-      <h3>Professional Summary</h3>
+    <!-- SUMMARY -->
+    <section class="resume-section">
+
+      <h2>01 / Professional Summary</h2>
+
       <p>
         Motivated Computer Science and Engineering student interested
         in programming, web development and emerging technologies.
@@ -33,54 +218,114 @@
         and problem-solving skills.
       </p>
 
-      <h3>Education</h3>
-      <p><strong>B.E. – Computer Science and Engineering</strong></p>
+    </section>
+
+    <!-- EDUCATION -->
+    <section class="resume-section">
+
+      <h2>02 / Education</h2>
+
+      <p><strong>Bachelor of Engineering (B.E.)</strong></p>
+
+      <p>Computer Science and Engineering</p>
+
       <p>Maratha Mandal Engineering College, Belagavi</p>
+
       <p>Currently pursuing 5th Semester</p>
 
-      <h3>Technical Skills</h3>
+    </section>
+
+    <!-- TECHNICAL SKILLS -->
+    <section class="resume-section">
+
+      <h2>03 / Technical Skills</h2>
+
       <ul>
         <li>C Programming</li>
         <li>Java</li>
         <li>Python</li>
-        <li>HTML and CSS</li>
+        <li>HTML</li>
+        <li>CSS</li>
         <li>JavaScript</li>
       </ul>
 
-      <h3>Soft Skills</h3>
+    </section>
+
+    <!-- SOFT SKILLS -->
+    <section class="resume-section">
+
+      <h2>04 / Soft Skills</h2>
+
       <ul>
         <li>Problem Solving</li>
         <li>Teamwork</li>
         <li>Communication</li>
         <li>Willingness to Learn</li>
+        <li>Adaptability</li>
       </ul>
 
-      <h3>Projects</h3>
+    </section>
+
+    <!-- PROJECTS -->
+    <section class="resume-section">
+
+      <h2>05 / Academic Projects</h2>
 
       <p><strong>1. Rain Detector</strong></p>
+
       <p>
         Developed a mini project using a rain sensor to detect rainfall
         and provide an alert when rain is detected.
       </p>
 
       <p><strong>2. Personal Portfolio Website</strong></p>
+
       <p>
-        Created a personal website to showcase academic details,
-        technical skills and projects using HTML, CSS and JavaScript.
+        Created a personal website using HTML, CSS and JavaScript
+        to showcase academic details, technical skills and projects.
       </p>
 
-      <h3>Professional Interests</h3>
-      <p>
-        Web Development, Software Development and Emerging Technologies.
-      </p>
+    </section>
 
-    </div>
+    <!-- INTERESTS -->
+    <section class="resume-section">
 
+      <h2>06 / Professional Interests</h2>
+
+      <ul>
+        <li>Web Development</li>
+        <li>Software Development</li>
+        <li>Emerging Technologies</li>
+        <li>Programming and Problem Solving</li>
+      </ul>
+
+    </section>
+
+    <!-- ACTIONS -->
     <div class="resume-actions">
-      <button class="btn btn-gold" onclick="window.print()">
+
+      <a href="./index.html#biodata"
+         target="_blank"
+         rel="noopener noreferrer"
+         class="btn btn-outline">
+        ← Back to Portfolio
+      </a>
+
+      <button type="button"
+              class="btn btn-gold"
+              onclick="window.print()">
         Print / Save as PDF ↓
       </button>
+
     </div>
 
+    <footer class="resume-footer">
+      © 2026 Rohit D Katti. All Rights Reserved.
+    </footer>
+
   </div>
-</section>
+
+</main>
+
+</body>
+</html>
