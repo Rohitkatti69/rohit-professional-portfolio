@@ -5,166 +5,229 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="theme-color" content="#090909">
-  <meta name="description" content="Rohit D Katti - Professional Resume">
 
   <title>Rohit D Katti | Resume</title>
 
-  <link rel="stylesheet" href="./style.css?v=6">
-
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
 
   <style>
-    .resume-page {
-      min-height: 100vh;
-      padding: 60px 20px;
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
     }
 
-    .resume-container {
-      max-width: 900px;
+    body {
+      background: #090909;
+      color: #f5f2eb;
+      font-family: 'DM Sans', sans-serif;
+      padding: 35px 18px;
+      line-height: 1.7;
+    }
+
+    .resume-card {
+      max-width: 850px;
       margin: auto;
       padding: 45px;
-      background: #111;
-      border: 1px solid rgba(214,184,117,0.25);
-      border-radius: 18px;
-      box-shadow: 0 20px 60px rgba(0,0,0,0.35);
+      background: #141414;
+      border: 1px solid rgba(214,184,117,0.22);
+      border-radius: 16px;
     }
 
     .resume-header {
       text-align: center;
-      padding-bottom: 30px;
+      padding-bottom: 28px;
       border-bottom: 1px solid rgba(214,184,117,0.3);
     }
 
     .resume-header h1 {
       font-family: 'Playfair Display', serif;
+      font-size: 36px;
       color: #d6b875;
-      font-size: 38px;
-      margin-bottom: 10px;
+      letter-spacing: 1px;
     }
 
-    .resume-header p {
+    .resume-header h3 {
+      color: #f5f2eb;
+      font-weight: 500;
+      margin: 8px 0;
+    }
+
+    .contact-info {
+      margin-top: 15px;
       color: #aaa;
-      line-height: 1.8;
+      font-size: 14px;
+      overflow-wrap: anywhere;
     }
 
-    .resume-contact {
-      display: flex;
-      justify-content: center;
-      flex-wrap: wrap;
-      gap: 12px 22px;
-      margin-top: 18px;
-    }
-
-    .resume-contact a {
+    .contact-info a {
       color: #d6b875;
       text-decoration: none;
-      font-size: 14px;
     }
 
     .resume-section {
-      margin-top: 32px;
+      margin-top: 30px;
     }
 
     .resume-section h2 {
       color: #d6b875;
-      font-size: 20px;
+      font-size: 17px;
+      letter-spacing: 1px;
       margin-bottom: 15px;
-      padding-bottom: 10px;
+      padding-bottom: 9px;
       border-bottom: 1px solid rgba(214,184,117,0.2);
     }
 
-    .resume-section p {
-      color: #ddd;
-      line-height: 1.8;
-      margin-bottom: 10px;
+    .resume-section p,
+    .resume-section li {
+      color: #c7c4bc;
+      font-size: 14px;
     }
 
-    .resume-section ul {
-      padding-left: 22px;
-      color: #ddd;
-      line-height: 2;
+    .education-card,
+    .project-card {
+      background: #1b1b1b;
+      border: 1px solid rgba(214,184,117,0.15);
+      border-radius: 10px;
+      padding: 20px;
+      margin-bottom: 13px;
     }
 
-    .resume-section strong {
+    .education-card h3,
+    .project-card h3 {
       color: #f5f2eb;
+      font-size: 16px;
+      margin-bottom: 5px;
+    }
+
+    .education-card .degree,
+    .project-card .project-type {
+      color: #d6b875;
+      font-size: 14px;
+      font-weight: 600;
+    }
+
+    .education-card span {
+      display: inline-block;
+      margin-top: 8px;
+      color: #aaa;
+      font-size: 13px;
+    }
+
+    .skills-list,
+    .strengths-list,
+    .interests-list {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      list-style: none;
+    }
+
+    .skills-list li,
+    .strengths-list li,
+    .interests-list li {
+      background: #1b1b1b;
+      color: #d6b875;
+      border: 1px solid rgba(214,184,117,0.2);
+      padding: 8px 15px;
+      border-radius: 6px;
+      font-size: 13px;
+    }
+
+    .project-card p {
+      margin-top: 7px;
     }
 
     .resume-actions {
       display: flex;
       justify-content: center;
+      gap: 14px;
       flex-wrap: wrap;
-      gap: 15px;
-      margin-top: 40px;
+      margin-top: 35px;
     }
 
-    .resume-footer {
-      text-align: center;
-      color: #777;
-      font-size: 13px;
-      margin-top: 30px;
+    .resume-actions a,
+    .resume-actions button {
+      background: #d6b875;
+      color: #090909;
+      border: none;
+      border-radius: 7px;
+      padding: 12px 22px;
+      text-decoration: none;
+      font-family: inherit;
+      font-weight: 700;
+      cursor: pointer;
     }
 
-    @media(max-width:600px) {
-      .resume-page {
-        padding: 25px 12px;
+    @media(max-width: 600px) {
+      body {
+        padding: 15px 10px;
       }
 
-      .resume-container {
+      .resume-card {
         padding: 25px 18px;
       }
 
       .resume-header h1 {
         font-size: 29px;
       }
-
-      .resume-section p,
-      .resume-section li {
-        font-size: 14px;
-      }
     }
 
     @media print {
-      @page {
-        margin: 15mm;
-      }
-
       body {
-        background: white !important;
-        color: black !important;
-      }
-
-      .resume-page {
+        background: white;
+        color: black;
         padding: 0;
       }
 
-      .resume-container {
-        background: white !important;
-        color: black !important;
+      .resume-card {
+        max-width: 100%;
         border: none;
-        box-shadow: none;
-        padding: 10px;
+        border-radius: 0;
+        background: white;
+        color: black;
+        padding: 20px;
       }
 
       .resume-header h1,
-      .resume-section h2 {
-        color: #8a6826 !important;
+      .resume-section h2,
+      .education-card .degree,
+      .project-card .project-type {
+        color: #222;
       }
 
-      .resume-header p,
+      .resume-header h3,
       .resume-section p,
       .resume-section li,
-      .resume-contact a,
-      .resume-section strong {
-        color: black !important;
+      .education-card h3,
+      .project-card h3 {
+        color: #222;
       }
 
-      .resume-actions,
-      .resume-footer {
-        display: none !important;
+      .contact-info,
+      .education-card span {
+        color: #444;
       }
 
-      .resume-section {
+      .contact-info a {
+        color: #222;
+      }
+
+      .education-card,
+      .project-card,
+      .skills-list li,
+      .strengths-list li,
+      .interests-list li {
+        background: white;
+        border: 1px solid #ccc;
+        color: #222;
         break-inside: avoid;
+      }
+
+      .resume-actions {
+        display: none;
       }
     }
   </style>
@@ -172,75 +235,55 @@
 
 <body>
 
-<main class="resume-page">
-
-  <div class="resume-container">
+  <main class="resume-card">
 
     <!-- HEADER -->
     <header class="resume-header">
-
-      <p class="eyebrow">PROFESSIONAL RESUME</p>
-
       <h1>ROHIT D KATTI</h1>
+      <h3>Computer Science & Engineering Student</h3>
 
-      <p>Computer Science & Engineering Student</p>
-
-      <p>Belagavi, Karnataka, India</p>
-
-      <div class="resume-contact">
-
-        <a href="tel:+917795310403">
-          +91 77953 10403
-        </a>
-
+      <div class="contact-info">
+        Belagavi, Karnataka, India<br>
+        +91 77953 10403 |
         <a href="mailto:rohitkatti964@gmail.com">
           rohitkatti964@gmail.com
-        </a>
-
+        </a><br>
         <a href="https://github.com/Rohitkatti69"
-           target="_blank" rel="noopener noreferrer">
-          GitHub ↗
+           target="_blank"
+           rel="noopener noreferrer">
+          GitHub: github.com/Rohitkatti69
         </a>
-
       </div>
-
     </header>
 
-    <!-- SUMMARY -->
+    <!-- PROFESSIONAL SUMMARY -->
     <section class="resume-section">
-
       <h2>01 / Professional Summary</h2>
-
       <p>
-        Motivated Computer Science and Engineering student interested
-        in programming, web development and emerging technologies.
-        Enjoys developing practical projects and improving technical
-        and problem-solving skills.
+        Motivated Computer Science and Engineering student with an
+        interest in programming, web development and emerging
+        technologies. Enjoys learning new skills, solving problems
+        and developing practical projects.
       </p>
-
     </section>
 
     <!-- EDUCATION -->
     <section class="resume-section">
+      <h2>02 / Educational Details</h2>
 
-      <h2>02 / Education</h2>
-
-      <p><strong>Bachelor of Engineering (B.E.)</strong></p>
-
-      <p>Computer Science and Engineering</p>
-
-      <p>Maratha Mandal Engineering College, Belagavi</p>
-
-      <p>Currently pursuing 5th Semester</p>
-
+      <div class="education-card">
+        <h3>Bachelor of Engineering (B.E.)</h3>
+        <p class="degree">Computer Science and Engineering</p>
+        <p>Maratha Mandal Engineering College, Belagavi</p>
+        <span>Currently Pursuing | 5th Semester</span>
+      </div>
     </section>
 
     <!-- TECHNICAL SKILLS -->
     <section class="resume-section">
-
       <h2>03 / Technical Skills</h2>
 
-      <ul>
+      <ul class="skills-list">
         <li>C Programming</li>
         <li>Java</li>
         <li>Python</li>
@@ -248,84 +291,65 @@
         <li>CSS</li>
         <li>JavaScript</li>
       </ul>
-
     </section>
 
-    <!-- SOFT SKILLS -->
+    <!-- PERSONAL STRENGTHS -->
     <section class="resume-section">
+      <h2>04 / Personal Strengths</h2>
 
-      <h2>04 / Soft Skills</h2>
-
-      <ul>
-        <li>Problem Solving</li>
-        <li>Teamwork</li>
-        <li>Communication</li>
-        <li>Willingness to Learn</li>
+      <ul class="strengths-list">
+        <li>Problem-solving abilities</li>
+        <li>Teamwork and collaboration</li>
+        <li>Communication skills</li>
+        <li>Willingness to learn</li>
         <li>Adaptability</li>
       </ul>
-
     </section>
 
     <!-- PROJECTS -->
     <section class="resume-section">
-
       <h2>05 / Academic Projects</h2>
 
-      <p><strong>1. Rain Detector</strong></p>
+      <div class="project-card">
+        <h3>Rain Detector</h3>
+        <p class="project-type">Mini Project</p>
+        <p>
+          Developed a rain detection system using a rain sensor
+          to detect rainfall and provide an alert.
+        </p>
+      </div>
 
-      <p>
-        Developed a mini project using a rain sensor to detect rainfall
-        and provide an alert when rain is detected.
-      </p>
-
-      <p><strong>2. Personal Portfolio Website</strong></p>
-
-      <p>
-        Created a personal website using HTML, CSS and JavaScript
-        to showcase academic details, technical skills and projects.
-      </p>
-
+      <div class="project-card">
+        <h3>Personal Portfolio Website</h3>
+        <p class="project-type">Web Development Project</p>
+        <p>
+          Created a personal portfolio website using HTML, CSS
+          and JavaScript to showcase personal information,
+          technical skills and projects.
+        </p>
+      </div>
     </section>
 
-    <!-- INTERESTS -->
+    <!-- PROFESSIONAL INTERESTS -->
     <section class="resume-section">
-
       <h2>06 / Professional Interests</h2>
 
-      <ul>
+      <ul class="interests-list">
         <li>Web Development</li>
         <li>Software Development</li>
         <li>Emerging Technologies</li>
-        <li>Programming and Problem Solving</li>
+        <li>Programming</li>
+        <li>Problem Solving</li>
       </ul>
-
     </section>
 
     <!-- ACTIONS -->
     <div class="resume-actions">
-
-      <a href="./index.html#biodata"
-         target="_blank"
-         rel="noopener noreferrer"
-         class="btn btn-outline">
-        ← Back to Portfolio
-      </a>
-
-      <button type="button"
-              class="btn btn-gold"
-              onclick="window.print()">
-        Print / Save as PDF ↓
-      </button>
-
+      <a href="index.html">Back to Portfolio</a>
+      <button onclick="window.print()">Download / Print PDF</button>
     </div>
 
-    <footer class="resume-footer">
-      © 2026 Rohit D Katti. All Rights Reserved.
-    </footer>
-
-  </div>
-
-</main>
+  </main>
 
 </body>
 </html>
