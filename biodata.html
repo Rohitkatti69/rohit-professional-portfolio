@@ -5,10 +5,11 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="theme-color" content="#090909">
+  <meta name="description" content="Rohit D Katti - Personal Biodata">
 
   <title>Rohit D Katti | Biodata</title>
 
-  <link rel="stylesheet" href="./style.css?v=4">
+  <link rel="stylesheet" href="./style.css?v=6">
 
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
 
@@ -104,6 +105,10 @@
     }
 
     @media (max-width: 600px) {
+      .biodata-page {
+        padding: 25px 12px;
+      }
+
       .biodata-container {
         padding: 25px 18px;
       }
@@ -123,6 +128,10 @@
     }
 
     @media print {
+      @page {
+        margin: 15mm;
+      }
+
       body {
         background: white !important;
         color: black !important;
@@ -193,7 +202,6 @@
       <h2>01 / Personal Information</h2>
 
       <table class="biodata-table">
-
         <tr>
           <td>Full Name</td>
           <td>Rohit D Katti</td>
@@ -216,9 +224,13 @@
 
         <tr>
           <td>GitHub</td>
-          <td>github.com/Rohitkatti69</td>
+          <td>
+            <a href="https://github.com/Rohitkatti69"
+               target="_blank" rel="noopener noreferrer">
+              github.com/Rohitkatti69 ↗
+            </a>
+          </td>
         </tr>
-
       </table>
 
     </section>
@@ -229,7 +241,6 @@
       <h2>02 / Educational Details</h2>
 
       <table class="biodata-table">
-
         <tr>
           <td>Degree</td>
           <td>Bachelor of Engineering (B.E.)</td>
@@ -249,7 +260,6 @@
           <td>Current Semester</td>
           <td>5th Semester</td>
         </tr>
-
       </table>
 
     </section>
@@ -335,11 +345,16 @@
     <!-- ACTION BUTTONS -->
     <div class="biodata-actions">
 
-      <a href="./index.html#biodata" class="btn btn-outline">
+      <a href="./index.html#biodata"
+         target="_blank"
+         rel="noopener noreferrer"
+         class="btn btn-outline">
         ← Back to Portfolio
       </a>
 
-      <button class="btn btn-gold" onclick="window.print()">
+      <button type="button"
+              class="btn btn-gold"
+              onclick="window.print()">
         Print / Save as PDF ↓
       </button>
 
