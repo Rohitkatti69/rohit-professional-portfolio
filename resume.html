@@ -42,6 +42,20 @@
       border-bottom: 1px solid rgba(214,184,117,0.3);
     }
 
+    /* PROFILE PHOTO */
+    .profile-photo {
+      width: 140px;
+      height: 140px;
+      display: block;
+      object-fit: cover;
+      object-position: center 25%;
+      border-radius: 50%;
+      border: 3px solid #d6b875;
+      padding: 4px;
+      margin: 0 auto 18px;
+      box-shadow: 0 0 28px rgba(214,184,117,0.16);
+    }
+
     .resume-header h1 {
       font-family: 'Playfair Display', serif;
       font-size: 36px;
@@ -173,6 +187,11 @@
       .resume-header h1 {
         font-size: 29px;
       }
+
+      .profile-photo {
+        width: 120px;
+        height: 120px;
+      }
     }
 
     @media print {
@@ -239,6 +258,13 @@
 
     <!-- HEADER -->
     <header class="resume-header">
+
+      <img
+        src="./profile1.webp"
+        alt="Rohit D Katti"
+        class="profile-photo"
+      >
+
       <h1>ROHIT D KATTI</h1>
       <h3>Computer Science & Engineering Student</h3>
 
